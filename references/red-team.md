@@ -13,6 +13,19 @@ Score every slot the format uses, 0 to 3. Be strict. A 3 is rare.
 
 Give every score a one-line reason. Do not average the scores into a single grade: one 0 in a heavy slot sinks a pitch that is 3s everywhere else. Instead, report where belief breaks: the first slot, read in order, that would make this audience stop believing.
 
+## Sharpness check (presented pitches)
+
+Run alongside the scorecard for any deck or script that will be presented. `scripts/check_copy.py` covers the countable parts.
+
+- **Slides:** how many, and is there one thing on each? Over 10 for a pitch under 7 minutes is too many.
+- **Words on screen:** any line over 10 words, any slide with more than a line and one quiet sub-line.
+- **AI traces:** dashes, banned words, label or colon headlines, "not just X, it's Y", emoji, exclamation marks. Any one of these is a fix.
+- **Hedges:** count per minute of script. Zero is the target.
+- **The open:** does the first sentence matter, or is it a greeting?
+- **The landing lines:** is there one line per section worth remembering?
+- **The close:** is the last sentence the ask?
+- **Design:** headers, footers, slide numbers, repeated logos, icons, stock images, more than one font family. Any one of these is a fix.
+
 ## The evidence ladder
 
 Proof of demand, strongest first. Lead with the highest rung you have. Never describe a lower rung in the language of a higher one: an LOI is not a contract, a pilot is not a customer, an interview is not demand.

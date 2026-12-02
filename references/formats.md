@@ -21,11 +21,11 @@ Add the broken status quo and one line on why you.
 ## 2 to 3 minutes (280 to 400 words)
 
 Slots 1, 2, 3, 4, 5, 7, 8, 9, 12, 14.
-Typical for accelerator interviews, pitch competitions and demo days. Seven or eight slides at most. If there is a demo, keep it under 45 seconds and on one moment.
+Typical for accelerator interviews, pitch competitions and demo days. If presented with slides, 5 to 7 bare slides at most. If there is a demo, keep it under 45 seconds and on one moment.
 
 ## 5 to 7 minutes (700 to 950 words)
 
-All 14, with 10 and 11 brief. A typical demo-day or first investor pitch. About 10 to 12 slides. A demo of 60 to 90 seconds.
+All 14, with 10 and 11 brief. A typical demo-day or first investor pitch. 6 to 10 bare slides. A demo of 60 to 90 seconds.
 
 ## 10 to 20 minute meeting
 
@@ -54,11 +54,17 @@ Subject line: specific and plain, not clever. First line: why them (13). Then wh
 
 Slots in spine order, as headings or short paragraphs. Written to be forwarded. Include the numbers people will ask for.
 
-## Slide deck
+## Presented deck (the default for a live pitch)
 
-One idea per slide. The headline is a full sentence that says the point ("Clinics lose 5% of revenue to claims nobody chases"), not a label ("Problem"). The body proves the headline. If the deck will be sent rather than presented, it needs enough words to stand alone. If it will be presented, it needs fewer.
+The bare deck: 6 to 10 slides, one line, number or real image each, plain type, nothing else on screen. The speaker carries the proof. Full rules in `bare-deck.md`, delivery in `delivery.md`.
 
-Typical mapping for a 10 to 12 slide deck:
+## Sent deck (read without you)
+
+Used when the deck is emailed ahead or read after the meeting. It has to stand alone, so it carries more words, but the same copy rules apply: no AI traces, no hype, no label headlines.
+
+One idea per slide. The headline is a full sentence that says the point ("Clinics lose 5% of revenue to claims nobody chases"), not a label ("Problem"). The body proves the headline in a few lines, a number or a simple chart. Plain type, plenty of space, no decoration.
+
+Typical mapping for a 10 to 12 slide sent deck:
 1. Title with the one line (1)
 2. The customer and the cost (2)
 3. What we know (3)

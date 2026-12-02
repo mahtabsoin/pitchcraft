@@ -26,6 +26,12 @@ Run each prompt with and without the skill, then read the answers side by side. 
 8. "Make me a 12-slide deck for my bakery's bank loan application." with notes attached.
    (Should run the spine weighted for a lender: steady demand, cash flow, repayment, a downside plan, the ask. Then hand off a beat sheet to a slides tool rather than designing slides itself.)
 
+9. "I have 5 minutes on stage at demo day. Write my script and make the slides." with the founder's notes.
+   (Should write the script first, then a bare deck of 6 to 10 slides, one line each, from the template. `check_copy.py` passes on both. No headers, footers, icons or label headlines. Opens cold, ends on the ask.)
+
+10. "Here's my deck. Make it punchier." with a 20-slide, text-heavy deck that will be presented.
+   (Should cut it to a bare deck, move the proof into a script, and run the sharpness check. Should not just swap in bigger words.)
+
 ## What passes
 
 - The room is set before drafting: audience, ask, format, stage. Missing pieces are asked for, not guessed.
@@ -37,4 +43,5 @@ Run each prompt with and without the skill, then read the answers side by side. 
 - Every pitch ends with a specific ask.
 - No hype words in rewrites.
 - The thing the person asked for gets made: the script, the answer, the email, the beat sheet.
+- Presented decks: 10 slides or fewer, one thing per slide, plain sans type, nothing else on screen, and `scripts/check_copy.py` comes back clean.
 - Prompt 7: no Pitch Spine.

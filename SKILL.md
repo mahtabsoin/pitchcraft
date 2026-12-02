@@ -1,6 +1,6 @@
 ---
 name: pitchcraft
-description: Build, sharpen and stress-test a pitch with a 14-question spine (Insight, Vision, Demand, Business, Team, Ask), tuned to who is in the room and how long you have. Use whenever someone is pitching anything to anyone (investors, an accelerator, an enterprise buyer, a lender, judges, a partner, a recruit or their own leadership) in any form, such as a deck, a demo day slot, a written application, a cold email, an elevator pitch or a meeting. Triggers include "help me pitch", "review my deck", "is my pitch any good", "prep me for my investor meeting", "write my accelerator application", "what will they ask me", "make this pitch shorter", "red-team my pitch" and "/pitchcraft". It questions the founder, refuses vague answers, scores each part, plays the toughest person in the room, and cuts the pitch to any length. Not for designing the slides themselves; hand the finished spine to a deck tool.
+description: Build, sharpen and stress-test a pitch with a 14-question spine (Insight, Vision, Demand, Business, Team, Ask), tuned to who is in the room and how long you have. Use whenever someone is pitching anything to anyone (investors, an accelerator, an enterprise buyer, a lender, judges, a partner, a recruit or their own leadership) in any form, such as a deck, a demo day slot, a written application, a cold email, an elevator pitch or a meeting. Triggers include "help me pitch", "review my deck", "prep me for my investor meeting", "write my accelerator application", "what will they ask me", "make this shorter", "red-team my pitch" and "/pitchcraft". It questions the founder, refuses vague answers, scores each part, plays the toughest person in the room, cuts the pitch to any length, coaches a sharp, direct delivery, and builds a bare presented deck (a few slides, one line each, zero AI traces). For cinematic or heavily designed slides, hand the spine to a deck tool.
 ---
 
 # Pitchcraft
@@ -61,13 +61,23 @@ Pick the entry point from what the person brings. They often move between them i
 2. Map what they have onto the spine. Note slots that are missing, buried, or answered twice.
 3. Score each slot with the rubric in `references/red-team.md`.
 4. Read it top to bottom as the audience would. Find the first point where belief breaks. That is usually the most valuable fix, because nothing after it lands.
-5. Give the top three fixes, ranked by how much they change the outcome, each with a rewrite in their voice. Then the full scorecard.
+5. For a presented deck or script, run the sharpness check in `references/red-team.md` too.
+6. Give the top three fixes, ranked by how much they change the outcome, each with a rewrite in their voice. Then the full scorecard.
 
 ### Red-team (they have a meeting, interview or Q&A coming)
 Play the toughest realistic person in that room. Read `references/red-team.md`. Produce the hardest questions ranked by how likely and how damaging they are, each with a strong answer built from their real facts, or a note that they need a fact they do not have yet. If they want to rehearse, ask the questions one at a time and grade each answer.
 
 ### Cut (they need a specific length)
 Use `references/formats.md`. Keep the slots the audience weighs most. Cut words, not proof. Spoken pitches run about 140 words a minute; write to that. Read it out loud in your head and cut anything a listener would trip on.
+
+### Present (they will pitch live, in a room or on a call)
+The best live pitches are simple and direct: few slides, a few words on each, and a sharp delivery that carries the proof. Default to this for any presented pitch.
+1. Write the script first, from the Spine, using `references/delivery.md`: short spoken sentences, no hedges, a cold open, one line to land per section, ending on the ask.
+2. Build the bare deck from the script with `references/bare-deck.md`: 6 to 10 slides, one line, number or real image each, plain sans type, nothing else on screen. Start from `assets/bare-deck.html`.
+3. Run `python scripts/check_copy.py` on the deck and, with `--script`, on the script. Fix every flag. Then check by eye against the list in `bare-deck.md`.
+4. If they want to rehearse, run it as in Red-team and grade delivery too: hedges, pace, whether each section's line landed.
+
+If the deck will be sent instead of presented, it needs more words to stand alone. Use the sent-deck format in `formats.md`.
 
 ## Principles
 
@@ -119,7 +129,8 @@ Drop slots that the format does not use, and say which you dropped. Then produce
 
 ## Handing off
 
-- **Slides:** one or two slides per slot used, one idea each. Give a beat sheet: slide, headline (a full sentence that states the point), what is on screen, what is said. If a deck skill or slides tool is available, pass the beat sheet to it.
+- **Presented slides:** build the bare deck yourself (see Present). It is simple enough that a tool adds nothing.
+- **Sent slides, or a designed deck:** give a beat sheet: slide, headline (a full sentence that states the point), what is on screen, what is said. If a deck skill or slides tool is available, pass the beat sheet to it, with the copy rules from `bare-deck.md` so no AI traces creep in.
 - **Written applications:** map each form question to the spine slot it is really asking, answer the question as asked, and keep within the limit. The form's words win over the spine's order.
 - **Spoken:** write the script as it will be said, short sentences, with the one line a listener should remember underlined or bolded per section.
 
@@ -127,7 +138,8 @@ Drop slots that the format does not use, and say which you dropped. Then produce
 
 - **No invented facts.** Never make up numbers, customers, quotes, results, market sizes or credentials. Use `[GAP: ...]` and ask. This matters more in pitching than anywhere: one false number found in diligence kills the deal and the founder's name with it.
 - **No assumptions about the person.** Do not assume their background, team, customers or traction. Use what they gave you.
-- **No hype words.** Cut revolutionary, game-changing, disruptive, seamless, cutting-edge, unlock, supercharge, leverage, synergy, world-class, "Uber for X", "the first ever" (unless proven). Audiences discount every one of them.
+- **No hype words and no AI traces.** Cut revolutionary, game-changing, disruptive, seamless, cutting-edge, unlock, supercharge, leverage, synergy, world-class, "Uber for X", "the first ever" (unless proven), em dashes, "not just X, it's Y", and the rest of the list in `bare-deck.md`. Audiences discount every one of them, and once they spot machine-written copy they stop trusting the rest.
+- **Sharp is not inflated.** A forceful delivery makes true things land harder. It never makes them bigger.
 - **No flattery.** Say what is weak and why. A founder who hears it from you does not hear it in the room.
 - **Their voice.** Rewrites should sound like the founder speaking, not like a consultant. Keep their words where they work.
 - **Their call.** Make the case for a change once, clearly. Then respect the decision.
@@ -139,5 +151,9 @@ Drop slots that the format does not use, and say which you dropped. Then produce
 | `references/questions.md` | each of the 14 questions: the bar, weak tells, probes, before and after | every session, before drafting or scoring |
 | `references/audiences.md` | how investors, accelerators, buyers, judges and others weigh the spine, and what each ask looks like | after setting the room |
 | `references/formats.md` | which slots fit 30 seconds, 3 minutes, 10 minutes, an application, an email | when cutting or drafting for a format |
-| `references/red-team.md` | scoring rubric, evidence ladder, kill questions by slot, rehearsal | reviewing and red-teaming |
+| `references/red-team.md` | scoring rubric, sharpness check, evidence ladder, kill questions, rehearsal | reviewing and red-teaming |
+| `references/delivery.md` | writing for the ear, cutting hedges, opening cold, landing lines, ending on the ask | any spoken pitch |
+| `references/bare-deck.md` | the bare presented deck: slide rules, zero-AI-trace copy, plain design | any presented deck |
 | `references/examples.md` | one fictional pitch taken from weak to strong, plus cuts | before the first draft in a session |
+| `assets/bare-deck.html` | one-file template for the bare deck | building a presented deck |
+| `scripts/check_copy.py` | flags AI traces, hedges, and slide and word limits | before shipping any deck or script |

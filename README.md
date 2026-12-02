@@ -35,6 +35,20 @@ The spine is the thinking, not the slide count. A 30-second pitch uses five slot
 - **Review:** score an existing deck, script or application, find the first point where belief breaks, and give the top three fixes in your voice.
 - **Red-team:** the ten hardest questions this audience will ask, ranked, with answers built from your real facts. Or rehearse them one at a time.
 - **Cut:** a one-liner, 30 seconds, 3 minutes, 10 minutes, a written application, a cold email.
+- **Present:** the script, written for the ear, and a bare deck to go with it.
+
+## The bare deck
+
+Some of the best pitches are the simplest: a handful of slides, a line on each, and a sharp, direct delivery. That is Pitchcraft's default for any pitch presented live.
+
+- 6 to 10 slides. One line, one number or one real image on each.
+- One plain sans-serif typeface. Black on white or white on black. No headers, footers, slide numbers, icons or stock images.
+- Zero AI traces in the copy: no em dashes, no "not just X, it's Y", no "Introducing", no seamless, unlock or revolutionize, no label headlines like "The Problem".
+- The proof lives in what you say. The delivery rules cut hedges, open cold, land one line per section and end on the ask.
+
+`assets/bare-deck.html` is a one-file template (arrow keys to move, F for fullscreen). `scripts/check_copy.py` flags AI traces, hedges and slide limits before you ship.
+
+A deck that gets sent instead of presented needs more words to stand alone, so Pitchcraft has a sent-deck format for that.
 
 It adapts to the room: pre-seed and later investors, accelerators, enterprise buyers, competition judges, partners, co-founders and internal leadership each weigh the spine differently.
 
@@ -54,7 +68,9 @@ It adapts to the room: pre-seed and later investors, accelerators, enterprise bu
 - "Cut my pitch to 30 seconds."
 - "Red-team my deck as a skeptical Series A partner."
 
-Pair it with a deck tool for the slides. Pitchcraft hands off a beat sheet: one idea per slide, with the headline, what is on screen and what is said. [Stagecraft](https://github.com/mahtabsoin/stagecraft) turns that into a cinematic one-file deck.
+- "I'm presenting at demo day Friday. Write the script and the slides."
+
+For a cinematic or heavily designed deck, Pitchcraft hands off a beat sheet instead: one idea per slide, with the headline, what is on screen and what is said. [Stagecraft](https://github.com/mahtabsoin/stagecraft) turns that into a cinematic one-file deck.
 
 ## Files
 
@@ -64,7 +80,11 @@ references/questions.md     each question: the bar, weak tells, probes, before a
 references/audiences.md     how each audience weighs the spine, and what the ask looks like
 references/formats.md       which slots fit each length and format
 references/red-team.md      scoring, the evidence ladder, kill questions, rehearsal
+references/delivery.md      writing for the ear, cutting hedges, landing lines, ending on the ask
+references/bare-deck.md     the bare presented deck: slide rules, copy and design
 references/examples.md      one made-up pitch taken from weak to strong
+assets/bare-deck.html       one-file template for the bare deck
+scripts/check_copy.py       flags AI traces, hedges, and slide and word limits
 evals/prompts.md            test prompts and what a passing answer looks like
 ```
 
