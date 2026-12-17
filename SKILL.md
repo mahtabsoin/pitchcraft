@@ -76,6 +76,7 @@ The best live pitches are simple and direct: few slides, a few words on each, an
 2. Build the bare deck from the script with `references/bare-deck.md`: 6 to 10 slides, one line, number or real image each, plain sans type, nothing else on screen. Start from `assets/bare-deck.html`.
 3. Run `python scripts/check_copy.py` on the deck and, with `--script`, on the script. Fix every flag. Then check by eye against the list in `bare-deck.md`.
 4. If they want to rehearse, run it as in Red-team and grade delivery too: hedges, pace, whether each section's line landed.
+5. If they will record the pitch (a video application, a 40-second or 60-second slot) or want to rehearse to time, build a teleprompter from `assets/teleprompter.html`: put the final script in `SCRIPTS`, with `||` where a beat should land, and set the starting pace so the estimated time on screen fits the limit with a few seconds to spare. Check that estimate before handing it over. Publish it as a page they can open on the screen they will read from.
 
 If the deck will be sent instead of presented, it needs more words to stand alone. Use the sent-deck format in `formats.md`.
 
@@ -156,4 +157,5 @@ Drop slots that the format does not use, and say which you dropped. Then produce
 | `references/bare-deck.md` | the bare presented deck: slide rules, zero-AI-trace copy, plain design | any presented deck |
 | `references/examples.md` | one fictional pitch taken from weak to strong, plus cuts | before the first draft in a session |
 | `assets/bare-deck.html` | one-file template for the bare deck | building a presented deck |
+| `assets/teleprompter.html` | one-file teleprompter that scrolls the script at speaking pace, with beats, timing and a mirror mode | recording or rehearsing to time |
 | `scripts/check_copy.py` | flags AI traces, hedges, and slide and word limits | before shipping any deck or script |

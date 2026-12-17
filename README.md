@@ -48,6 +48,8 @@ Some of the best pitches are the simplest: a handful of slides, a line on each, 
 
 `assets/bare-deck.html` is a one-file template (arrow keys to move, F for fullscreen). `scripts/check_copy.py` flags AI traces, hedges and slide limits before you ship.
 
+Recording a video pitch? `assets/teleprompter.html` scrolls your script at the pace of speech. The words you're saying light up, it pauses at full stops and at the beats you mark with `||`, and it shows how long the script will run at the current speed. Tap or press space to start, slow it down or speed it up with the arrow keys, and switch on mirror mode for prompter glass.
+
 A deck that gets sent instead of presented needs more words to stand alone, so Pitchcraft has a sent-deck format for that.
 
 It adapts to the room: pre-seed and later investors, accelerators, enterprise buyers, competition judges, partners, co-founders and internal leadership each weigh the spine differently.
@@ -84,6 +86,7 @@ references/delivery.md      writing for the ear, cutting hedges, landing lines, 
 references/bare-deck.md     the bare presented deck: slide rules, copy and design
 references/examples.md      one made-up pitch taken from weak to strong
 assets/bare-deck.html       one-file template for the bare deck
+assets/teleprompter.html    one-file teleprompter that scrolls the script at speaking pace
 scripts/check_copy.py       flags AI traces, hedges, and slide and word limits
 evals/prompts.md            test prompts and what a passing answer looks like
 ```
